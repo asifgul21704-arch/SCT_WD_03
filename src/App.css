@@ -1,0 +1,98 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.app {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Calculator */
+.calculator {
+  width: 320px;
+  background: #1e1e2f;
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+}
+
+.display {
+  height: 70px;
+  background: #111;
+  color: #00ffcc;
+  font-size: 2rem;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding: 10px;
+  margin-bottom: 15px;
+  overflow-x: auto;
+}
+
+/* Buttons */
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+button {
+  height: 55px;
+  border: none;
+  border-radius: 10px;
+  font-size: 1.2rem;
+  cursor: pointer;
+  background: #2e2e4f;
+  color: white;
+  transition: 0.2s;
+}
+
+button:hover {
+  background: #3f3f6f;
+}
+
+.equal {
+  grid-column: span 2;
+  background: linear-gradient(135deg, #00c6ff, #0072ff);
+}
+
+/* Skeleton */
+.skeleton .display,
+.skeleton .btn {
+  background: #333;
+}
+
+.skeleton .btn {
+  height: 55px;
+  border-radius: 10px;
+}
+
+.shimmer {
+  animation: shimmer 1.2s infinite linear;
+  background: linear-gradient(
+    90deg,
+    #333 25%,
+    #444 37%,
+    #333 63%
+  );
+  background-size: 400% 100%;
+}
+
+@keyframes shimmer {
+  0% { background-position: 100% 0; }
+  100% { background-position: -100% 0; }
+}
+
+/* Responsive */
+@media (max-width: 400px) {
+  .calculator {
+    width: 90%;
+  }
+}
